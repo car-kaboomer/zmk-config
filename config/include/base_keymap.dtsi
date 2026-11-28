@@ -202,12 +202,12 @@ XX, &trans,        XX,            &trans, &lt MSEM LC(LS(TAB)), &lt LFTM LC(TAB)
 // ╰──────────────╯              ╰──────────────┴──────────────┴──────────────╯   ╰─────────────┴──────────────┴──────────────╯              ╰──────────────╯
                                   ENCODER LC(TAB) LC(LS(TAB)) ENCODER C_VOL_UP C_VOL_DN 
 )
-ZMK_LAYER(LeftHand_Mirror, // LFTM 3
+ZMK_LAYER(LeftHandMirror, // LFTM 3
     LAYER_ADAPTER(
 // ╭──────────────┬──────────────┬──────────────┬──────────────┬──────────────╮   ╭─────────────┬──────────────┬──────────────┬──────────────┬──────────────╮
-XX, &kp Z,         &kp LG(W),     &kp UP,        &kp LG(LS(T)), &kp C_VOL_UP,      free,         free,          &penta UP,     free,          free,          XX,
+XX, &kp LC(RIGHT), &kp LG(W),     &kp UP,        &kp LG(LS(T)), &kp C_VOL_UP,      free,         free,          &penta UP,     free,          free,          XX,
 // ├──────────────┼──────────────┼──────────────┼──────────────┼──────────────┤   ├─────────────┼──────────────┼──────────────┼──────────────┼──────────────┤
-XX, &kp F16,       &kp LEFT,      &kp DOWN,      &kp RIGHT,     &kp C_VOL_DN,      free,         &penta LEFT,   &penta DOWN,   &penta RIGHT,  &penta DEL,    XX,
+XX, &kp LC(LEFT),  &kp LEFT,      &kp DOWN,      &kp RIGHT,     &kp C_VOL_DN,      free,         &penta LEFT,   &penta DOWN,   &penta RIGHT,  &penta DEL,    XX,
 // ╰──────────────┼──────────────┼──────────────┼──────────────┼──────────────╯   ╰─────────────┼──────────────┼──────────────┼──────────────┼──────────────╯
 XX, &trans,        free,          free,          &kp BSPC,      XX,                XX,           &penta BSPC,   free,          free,          &trans,        XX,
 // ╭──────────────┼──────────────┴──────────────┼──────────────┼──────────────╮   ╭─────────────┼──────────────┼──────────────┴──────────────┼──────────────╮
@@ -228,7 +228,7 @@ XX, &mkp MB3,      XX,            &trans,        &trans,        &mkp MB1,       
 // ╰──────────────╯              ╰──────────────┴──────────────┴──────────────╯   ╰─────────────┴──────────────┴──────────────╯              ╰──────────────╯
                                   ENCODER C_VOL_UP C_VOL_DN //&inc_dec_kp PG_UP PG_DN
 )
-ZMK_LAYER(Mouse_mirror, // MSEM 5
+ZMK_LAYER(Mouse_Mirror, // MSEM 5
     LAYER_ADAPTER(
 // ╭──────────────┬──────────────┬──────────────┬──────────────┬──────────────╮   ╭─────────────┬──────────────┬──────────────┬──────────────┬──────────────╮
 XX, &mkp MB2,      &mkp MB4,      &mmv MOVE_UP,  &mkp MB5,      &kp LSHFT,         &kp C_VOL_UP, &mkp MB4,      &mmv MOVE_UP,  &mkp MB5,      &kp C_PP,      XX,
@@ -249,7 +249,7 @@ XX, XX,     &trans, &trans, &trans, XX,     XX,     &trans, &trans, &trans, XX, 
 XX, &trans, XX,     &trans, &trans, &trans, &trans, &trans, &trans, XX,     &trans, XX),
 ENCODER C_VOL_UP C_VOL_DN //&inc_dec_kp PG_UP PG_DN
 )
-ZMK_LAYER(Navigation, // NAVI 7
+ZMK_LAYER(Navig, // NAVI 7
     LAYER_ADAPTER(
 // ╭──────────────┬──────────────┬──────────────┬──────────────┬──────────────╮   ╭─────────────┬──────────────┬──────────────┬──────────────┬──────────────╮
 XX, &ss_s,         &kp CAG(5),    &kp TAB,       &kp ESC,       &kp C_VOL_UP,      &kp C_VOL_UP, &kp C_PREV,    &kp UP,        &kp C_FF,      &kp C_PP,      XX,
@@ -262,7 +262,7 @@ XX, &trans,/*&mo MCR*/ XX,        &trans,        &trans,        &trans,         
 // ╰──────────────╯              ╰──────────────┴──────────────┴──────────────╯   ╰─────────────┴──────────────┴──────────────╯              ╰──────────────╯
                                   ENCODER PG_UP PG_DN 
 )
-/*ZMK_LAYER(Util, // MCR 7
+/*ZMK_LAYER(Utility, // MCR 7
     LAYER_ADAPTER(
 // ╭──────────────┬──────────────┬──────────────┬──────────────┬──────────────╮   ╭─────────────┬──────────────┬──────────────┬──────────────┬──────────────╮
 XX, free,          free,          free,          free,          &kp C_VOL_UP,      free,         free,          &penta UP,     free,          free,          XX,
