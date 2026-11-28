@@ -10,4 +10,4 @@
 &right_encoder { status = "disabled"; steps = <80>; };
 
 
-#include "base_keymap.dtsi"
+#include "include/base_keymap.dtsi"
