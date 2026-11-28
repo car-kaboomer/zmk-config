@@ -1,4 +1,4 @@
-#include "layout_definition/ravine.dtsi"
+#include "include/ravine.dtsi"
 
 &sensors {
      status = "okay";
